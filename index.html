@@ -9,133 +9,197 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#0b1520;color:#d8e4f0;font-family:'Tajawal',sans-serif;direction:rtl;width:100%}
+body{background:#0b1520;color:#d8e4f0;font-family:'Tajawal',sans-serif;direction:rtl;overflow-x:hidden}
 
-.hero{min-height:100vh;background:linear-gradient(155deg,#071220 0%,#0e2240 35%,#163660 60%,#0a1e35 100%);display:flex;align-items:flex-end;padding:60px 80px 80px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 70% 40%,rgba(30,90,160,0.25) 0%,transparent 70%)}
-.hero-vline{position:absolute;right:38%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.08)}
-.hero-content{position:relative;z-index:1;max-width:700px}
-.hero-eyebrow{font-size:11px;letter-spacing:5px;color:#5a9fd4;text-transform:uppercase;margin-bottom:22px;font-weight:400}
-.hero-name{font-family:'Playfair Display',serif;font-size:72px;font-weight:900;line-height:1;color:#fff;white-space:nowrap;margin-bottom:14px}
+/* ══ HERO ══ */
+.hero{
+  min-height:100vh;
+  background:linear-gradient(155deg,#071220 0%,#0e2240 40%,#163660 70%,#0a1e35 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:80px 24px 60px;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(30,90,160,0.2) 0%,transparent 70%);
+}
+.hero-content{position:relative;z-index:1;max-width:860px;width:100%}
+.hero-eyebrow{
+  font-size:11px;letter-spacing:5px;color:#5a9fd4;
+  text-transform:uppercase;margin-bottom:24px;font-weight:400;
+}
+.hero-name{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(42px,7vw,84px);
+  font-weight:900;line-height:1.05;color:#fff;
+  margin-bottom:16px;
+}
 .hero-name span{color:#7ab8e0}
-.hero-role{font-size:16px;color:#6a9fc0;font-weight:300;letter-spacing:.5px;margin-bottom:36px}
-.hero-stats{display:flex;gap:44px}
-.hstat .n{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:#7ab8e0;line-height:1}
-.hstat .l{font-size:11px;color:#3a6a8a;letter-spacing:1px;margin-top:6px}
-.hero-scroll{margin-top:40px;width:40px;height:40px;border:1px solid rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);font-size:18px;cursor:pointer;transition:border-color .3s;text-decoration:none}
-.hero-scroll:hover{border-color:rgba(255,255,255,0.4)}
+.hero-role{
+  font-size:clamp(14px,2vw,18px);color:#6a9fc0;
+  font-weight:300;margin-bottom:48px;line-height:1.6;
+}
+.hero-stats{
+  display:flex;justify-content:center;gap:clamp(20px,5vw,60px);
+  flex-wrap:wrap;margin-bottom:44px;
+}
+.hstat .n{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,5vw,52px);font-weight:700;color:#7ab8e0;line-height:1;
+}
+.hstat .l{font-size:12px;color:#3a6a8a;letter-spacing:1px;margin-top:6px}
+.hero-divider{width:1px;height:60px;background:rgba(255,255,255,0.1);margin:0 auto 44px}
+.hero-scroll{
+  width:44px;height:44px;border:1px solid rgba(255,255,255,0.2);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,0.5);font-size:20px;cursor:pointer;
+  transition:border-color .3s,color .3s;text-decoration:none;margin:0 auto;
+}
+.hero-scroll:hover{border-color:rgba(255,255,255,0.5);color:#fff}
 
-.wrap{padding:80px}
-.wrap-alt{padding:80px;background:rgba(255,255,255,0.02)}
-.sec-eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#2a6496;display:flex;align-items:center;gap:14px;margin-bottom:32px}
-.sec-eyebrow::after{content:'';flex:1;height:1px;background:rgba(42,100,150,0.25)}
-.sec-heading{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;color:#e8f0f8;margin-bottom:24px;line-height:1.15}
+/* ══ SECTIONS ══ */
+.section{padding:clamp(60px,8vw,100px) clamp(20px,8vw,100px);max-width:1100px;margin:0 auto}
+.section-full{padding:clamp(60px,8vw,100px) clamp(20px,5vw,60px);background:rgba(255,255,255,0.02)}
+.section-full-inner{max-width:1100px;margin:0 auto}
 
-.about-text{font-size:15px;color:#6a9fc0;line-height:2;max-width:660px}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px;max-width:660px}
-.acard{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:14px;padding:24px 26px;border-right:3px solid #1a5080}
-.acard-n{font-family:'Playfair Display',serif;font-size:34px;font-weight:700;color:#7ab8e0}
-.acard-l{font-size:13px;color:#3a6a8a;margin-top:5px}
+.sec-eyebrow{
+  font-size:11px;letter-spacing:5px;text-transform:uppercase;
+  color:#2a6496;display:flex;align-items:center;gap:16px;margin-bottom:20px;
+}
+.sec-eyebrow::before{content:'';width:32px;height:1px;background:rgba(42,100,150,0.5)}
+.sec-eyebrow::after{content:'';flex:1;height:1px;background:rgba(42,100,150,0.2)}
 
-.timeline{display:flex;flex-direction:column}
+.sec-heading{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,4vw,52px);font-weight:700;
+  color:#e8f0f8;margin-bottom:28px;line-height:1.15;
+}
+
+/* ══ ABOUT ══ */
+.about-text{
+  font-size:clamp(14px,1.8vw,17px);color:#6a9fc0;
+  line-height:2;max-width:700px;margin-bottom:40px;
+}
+.about-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.acard{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:14px;padding:28px;
+  border-right:3px solid #1a5080;
+}
+.acard-n{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(28px,4vw,40px);font-weight:700;color:#7ab8e0;
+}
+.acard-l{font-size:13px;color:#3a6a8a;margin-top:6px}
+
+/* ══ EXPERIENCE ══ */
+.timeline{display:flex;flex-direction:column;gap:0}
 .tl-item{display:flex;gap:24px;padding-bottom:44px}
-.tl-left{display:flex;flex-direction:column;align-items:center;width:14px;flex-shrink:0;padding-top:6px}
+.tl-left{display:flex;flex-direction:column;align-items:center;width:16px;flex-shrink:0;padding-top:8px}
 .tl-dot{width:14px;height:14px;border-radius:50%;background:#1a6aaa;border:2px solid #4a9fd4;flex-shrink:0}
 .tl-connector{width:1px;background:rgba(42,100,150,0.25);flex:1;margin-top:8px}
 .tl-body{flex:1}
-.tl-date{font-size:11px;color:#2a6496;letter-spacing:2px;margin-bottom:6px;font-weight:500}
-.tl-role{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:#c8dcea;margin-bottom:5px}
-.tl-org{font-size:13px;color:#4a7fa5;font-weight:500;margin-bottom:10px}
-.tl-bullets{list-style:none;display:flex;flex-direction:column;gap:6px}
-.tl-bullets li{font-size:14px;color:#4a7fa5;line-height:1.7;padding-right:16px;position:relative}
+.tl-date{font-size:12px;color:#2a6496;letter-spacing:2px;margin-bottom:8px;font-weight:500}
+.tl-role{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(20px,2.5vw,26px);font-weight:700;color:#c8dcea;margin-bottom:6px;
+}
+.tl-org{font-size:14px;color:#4a7fa5;font-weight:500;margin-bottom:12px}
+.tl-bullets{list-style:none;display:flex;flex-direction:column;gap:7px}
+.tl-bullets li{
+  font-size:clamp(13px,1.5vw,15px);color:#4a7fa5;
+  line-height:1.7;padding-right:18px;position:relative;
+}
 .tl-bullets li::before{content:'◆';position:absolute;right:0;font-size:6px;color:#2a6496;top:8px}
 
-/* VIDEO CARDS — all as clickable thumbnails */
+/* ══ VIDEOS ══ */
 .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-
 .vcard{
   display:block;text-decoration:none;
   background:#0d1e30;border-radius:12px;overflow:hidden;
   border:1px solid rgba(255,255,255,0.07);
   transition:border-color .25s,transform .25s;
-  cursor:pointer;
 }
-.vcard:hover{border-color:rgba(74,159,212,0.45);transform:translateY(-3px)}
-
+.vcard:hover{border-color:rgba(74,159,212,0.45);transform:translateY(-4px)}
 .vthumb{position:relative;overflow:hidden;aspect-ratio:16/9;background:#0a1828}
-.vthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s,filter .35s;filter:grayscale(10%)}
-.vcard:hover .vthumb img{transform:scale(1.05);filter:grayscale(0%)}
-
-.voverlay{
-  position:absolute;inset:0;
-  background:linear-gradient(160deg,rgba(7,18,32,0.55) 0%,rgba(7,18,32,0.15) 100%);
-  display:flex;align-items:center;justify-content:center;
-  transition:background .3s;
-}
-.vcard:hover .voverlay{background:rgba(7,18,32,0.05)}
-
-.vplay{
-  width:52px;height:52px;border-radius:50%;
-  background:rgba(255,255,255,0.92);
-  display:flex;align-items:center;justify-content:center;
-  transition:transform .25s,box-shadow .25s;
-  box-shadow:0 4px 20px rgba(0,0,0,0.4);
-}
-.vcard:hover .vplay{transform:scale(1.12);box-shadow:0 6px 28px rgba(0,0,0,0.5)}
+.vthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s,filter .35s;filter:grayscale(10%)}
+.vcard:hover .vthumb img{transform:scale(1.06);filter:grayscale(0%)}
+.voverlay{position:absolute;inset:0;background:rgba(7,18,32,0.4);display:flex;align-items:center;justify-content:center;transition:background .3s}
+.vcard:hover .voverlay{background:rgba(7,18,32,0.1)}
+.vplay{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,0.92);display:flex;align-items:center;justify-content:center;transition:transform .25s;box-shadow:0 4px 20px rgba(0,0,0,0.4)}
+.vcard:hover .vplay{transform:scale(1.12)}
 .vplay-tri{width:0;height:0;border:9px solid transparent;border-left:17px solid #0b1520;margin-right:-3px}
-
-.vbrand{
-  position:absolute;top:10px;right:10px;
-  width:30px;height:30px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
-  font-size:13px;font-weight:700;font-family:Arial,sans-serif;
-  box-shadow:0 2px 8px rgba(0,0,0,0.5);
-}
+.vbrand{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;font-family:Arial,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,0.5)}
 .vbrand-yt{background:#FF0000;color:#fff}
 .vbrand-x{background:#000;color:#fff}
-
-.vfoot{padding:11px 14px;display:flex;align-items:center;justify-content:space-between}
+.vfoot{padding:12px 14px;display:flex;align-items:center;justify-content:space-between}
 .vbadge-yt{font-size:11px;padding:3px 10px;border-radius:8px;background:rgba(255,0,0,0.12);color:#ff5555;font-weight:600}
 .vbadge-x{font-size:11px;padding:3px 10px;border-radius:8px;background:rgba(255,255,255,0.07);color:#aaa;font-weight:600}
 .vlink-hint{font-size:11px;color:#2a6496}
 
+/* ══ SKILLS ══ */
 .skills{display:flex;flex-wrap:wrap;gap:10px}
-.stag{padding:8px 18px;background:rgba(26,80,128,0.15);border:1px solid rgba(26,80,128,0.35);border-radius:26px;font-size:13px;color:#6ab0d8;font-weight:500}
-.gdiv{height:1px;background:linear-gradient(90deg,rgba(26,80,128,0.4),transparent);margin:36px 0}
-.certs{display:flex;flex-direction:column;margin-top:10px}
-.cert{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:14px;color:#5a8aaa}
+.stag{
+  padding:9px 20px;
+  background:rgba(26,80,128,0.15);border:1px solid rgba(26,80,128,0.35);
+  border-radius:28px;font-size:clamp(12px,1.5vw,14px);color:#6ab0d8;font-weight:500;
+}
+.gdiv{height:1px;background:linear-gradient(90deg,rgba(26,80,128,0.4),transparent);margin:40px 0}
+.certs{display:flex;flex-direction:column}
+.cert{
+  display:flex;align-items:center;gap:14px;padding:15px 0;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+  font-size:clamp(13px,1.5vw,15px);color:#5a8aaa;
+}
 .cdot{width:7px;height:7px;background:#1a6aaa;border-radius:50%;flex-shrink:0}
 
-.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:660px}
-.cc{display:flex;align-items:center;gap:16px;padding:18px 22px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:12px;transition:border-color .2s}
-.cc:hover{border-color:rgba(74,159,212,0.3)}
-.cico{width:38px;height:38px;background:rgba(26,80,128,0.2);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;color:#4a9fd4}
-.clbl{font-size:11px;color:#2a5070;margin-bottom:4px}
-.cval{font-size:14px;font-weight:500;color:#8abcd8}
-
-footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);text-align:center;font-size:12px;color:#2a5070;letter-spacing:1.5px;background:rgba(0,0,0,0.2)}
-
-@media(max-width:768px){
-  .hero{padding:40px 24px 50px;min-height:auto}
-  .hero-name{font-size:36px;white-space:normal}
-  .wrap,.wrap-alt{padding:48px 24px}
-  .vgrid{grid-template-columns:1fr 1fr}
-  .about-grid,.cgrid{grid-template-columns:1fr}
-  .hero-stats{gap:20px}
-  footer{padding:24px}
+/* ══ CONTACT ══ */
+.cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.cc{
+  display:flex;align-items:center;gap:16px;
+  padding:20px 24px;background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.07);border-radius:12px;
+  transition:border-color .2s;
 }
-@media(max-width:480px){
+.cc:hover{border-color:rgba(74,159,212,0.35)}
+.cico{
+  width:42px;height:42px;background:rgba(26,80,128,0.2);
+  border-radius:10px;display:flex;align-items:center;
+  justify-content:center;font-size:18px;flex-shrink:0;color:#4a9fd4;
+}
+.clbl{font-size:11px;color:#2a5070;margin-bottom:4px;letter-spacing:1px}
+.cval{font-size:clamp(13px,1.5vw,15px);font-weight:500;color:#8abcd8}
+
+/* ══ FOOTER ══ */
+footer{
+  padding:32px 24px;border-top:1px solid rgba(255,255,255,0.06);
+  text-align:center;font-size:13px;color:#2a5070;
+  letter-spacing:1.5px;background:rgba(0,0,0,0.2);
+}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:900px){
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .hero-stats{gap:24px}
+  .about-grid{grid-template-columns:1fr}
+  .cgrid{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr 1fr}
+  .tl-item{gap:14px}
+}
+@media(max-width:420px){
   .vgrid{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 
+<!-- HERO -->
 <section class="hero">
-  <div class="hero-vline"></div>
   <div class="hero-content">
     <div class="hero-eyebrow">Digital Production Specialist · Portfolio 2026</div>
-    <div class="hero-name">ماجد سعيد المالكي <span>·</span></div>
+    <div class="hero-name">ماجد سعيد <span>المالكي</span></div>
     <div class="hero-role">أخصائي إدارة إنتاج رقمي · صانع أفلام · مبتكر في الذكاء الاصطناعي</div>
     <div class="hero-stats">
       <div class="hstat"><div class="n">15+</div><div class="l">سنة خبرة</div></div>
@@ -147,143 +211,141 @@ footer{padding:36px 80px;border-top:1px solid rgba(255,255,255,0.06);text-align:
   </div>
 </section>
 
-<section id="about" class="wrap">
-  <div class="sec-eyebrow">ABOUT ME</div>
-  <div class="sec-heading">من أنا</div>
-  <div class="about-text">أخصائي إدارة إنتاج رقمي وصانع أفلام بخبرة تتجاوز 15 عاماً في التخطيط الإعلامي والحملات التسويقية وقيادة الفرق التقنية والإبداعية. متميز في دمج تقنيات الذكاء الاصطناعي الناشئة لتطوير حلول إعلامية رائدة وضمان أعلى معايير الجودة.</div>
-  <div class="about-grid">
-    <div class="acard"><div class="acard-n">50+</div><div class="acard-l">حملة رقمية ناجحة</div></div>
-    <div class="acard"><div class="acard-n">15+</div><div class="acard-l">سنة في الإنتاج الإعلامي</div></div>
-    <div class="acard"><div class="acard-n">G20</div><div class="acard-l">إنتاج أفلام مجموعة العلوم S20</div></div>
-    <div class="acard"><div class="acard-n">360°</div><div class="acard-l">ريادة تصوير بانورامي + AI</div></div>
-  </div>
-</section>
-
-<section class="wrap-alt">
-  <div class="sec-eyebrow">EXPERIENCE</div>
-  <div class="sec-heading">المسار المهني</div>
-  <div class="timeline">
-    <div class="tl-item">
-      <div class="tl-left"><div class="tl-dot"></div><div class="tl-connector"></div></div>
-      <div class="tl-body">
-        <div class="tl-date">2026 — حتى الآن</div>
-        <div class="tl-role">مشارك ومبتكر تقني</div>
-        <div class="tl-org">معسكر الابتكار الإعلامي</div>
-        <ul class="tl-bullets">
-          <li>تطوير منصة ذكاء اصطناعي لدبلجة وقص الفيديوهات آلياً</li>
-          <li>بناء نموذج أولي (Prototype) لأتمتة عمليات تحرير الفيديو</li>
-        </ul>
-      </div>
+<!-- ABOUT -->
+<div id="about" style="background:#0c1825">
+  <div class="section">
+    <div class="sec-eyebrow">ABOUT ME</div>
+    <div class="sec-heading">من أنا</div>
+    <div class="about-text">
+      أخصائي إدارة إنتاج رقمي وصانع أفلام بخبرة تتجاوز 15 عاماً في التخطيط الإعلامي والحملات التسويقية وقيادة الفرق التقنية والإبداعية. متميز في دمج تقنيات الذكاء الاصطناعي الناشئة لتطوير حلول إعلامية رائدة وضمان أعلى معايير الجودة.
     </div>
-    <div class="tl-item">
-      <div class="tl-left"><div class="tl-dot"></div><div class="tl-connector" style="background:transparent"></div></div>
-      <div class="tl-body">
-        <div class="tl-date">2008 — حتى الآن</div>
-        <div class="tl-role">أخصائي إدارة إنتاج رقمي</div>
-        <div class="tl-org">مدينة الملك عبدالعزيز للعلوم والتقنية — كاكست</div>
-        <ul class="tl-bullets">
-          <li>قيادة إنتاج الأفلام الوثائقية والحملات الإعلامية عالية التأثير</li>
-          <li>إدارة فرق الإنتاج والموردين من الفكرة حتى التسليم النهائي</li>
-          <li>قيادة إنتاج أكثر من 50 حملة رقمية بنتائج ملموسة</li>
-          <li>المساهمة في أفلام مجموعة العلوم S20 ضمن قمة G20</li>
-          <li>عضو الفريق الإعلامي لمؤتمر LEAP نسختي 23 و24</li>
-          <li>ريادة استخدام تصوير 360° والذكاء الاصطناعي في الإنتاج</li>
-        </ul>
-      </div>
+    <div class="about-grid">
+      <div class="acard"><div class="acard-n">50+</div><div class="acard-l">حملة رقمية ناجحة</div></div>
+      <div class="acard"><div class="acard-n">15+</div><div class="acard-l">سنة في الإنتاج الإعلامي</div></div>
+      <div class="acard"><div class="acard-n">G20</div><div class="acard-l">إنتاج أفلام مجموعة العلوم S20</div></div>
+      <div class="acard"><div class="acard-n">360°</div><div class="acard-l">ريادة تصوير بانورامي + AI</div></div>
     </div>
   </div>
-</section>
+</div>
 
-<section class="wrap">
-  <div class="sec-eyebrow">WORK — 10 أعمال مرئية</div>
-  <div class="sec-heading">أعمالي المرئية</div>
-  <div class="vgrid" id="vgrid"></div>
-</section>
+<!-- EXPERIENCE -->
+<div class="section-full">
+  <div class="section-full-inner">
+    <div class="sec-eyebrow">EXPERIENCE</div>
+    <div class="sec-heading">المسار المهني</div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot"></div><div class="tl-connector"></div></div>
+        <div class="tl-body">
+          <div class="tl-date">2026 — حتى الآن</div>
+          <div class="tl-role">مشارك ومبتكر تقني</div>
+          <div class="tl-org">معسكر الابتكار الإعلامي</div>
+          <ul class="tl-bullets">
+            <li>تطوير منصة ذكاء اصطناعي لدبلجة وقص الفيديوهات آلياً</li>
+            <li>بناء نموذج أولي (Prototype) لأتمتة عمليات تحرير الفيديو</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-left"><div class="tl-dot"></div></div>
+        <div class="tl-body">
+          <div class="tl-date">2008 — حتى الآن</div>
+          <div class="tl-role">أخصائي إدارة إنتاج رقمي</div>
+          <div class="tl-org">مدينة الملك عبدالعزيز للعلوم والتقنية — كاكست</div>
+          <ul class="tl-bullets">
+            <li>قيادة إنتاج الأفلام الوثائقية والحملات الإعلامية عالية التأثير</li>
+            <li>إدارة فرق الإنتاج والموردين من الفكرة حتى التسليم النهائي</li>
+            <li>قيادة إنتاج أكثر من 50 حملة رقمية بنتائج ملموسة</li>
+            <li>المساهمة في أفلام مجموعة العلوم S20 ضمن قمة G20</li>
+            <li>عضو الفريق الإعلامي لمؤتمر LEAP نسختي 23 و24</li>
+            <li>ريادة استخدام تصوير 360° والذكاء الاصطناعي في الإنتاج</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
-<section class="wrap-alt">
-  <div class="sec-eyebrow">SKILLS</div>
-  <div class="sec-heading">المهارات</div>
-  <div class="skills">
-    <span class="stag">إدارة المشاريع PMP</span>
-    <span class="stag">Prompt Engineering</span>
-    <span class="stag">Adobe Premiere</span>
-    <span class="stag">After Effects</span>
-    <span class="stag">Final Cut Pro</span>
-    <span class="stag">AI Video Tools</span>
-    <span class="stag">Seedance 2.0</span>
-    <span class="stag">إنتاج وثائقي</span>
-    <span class="stag">تصوير 360°</span>
-    <span class="stag">Live Streaming</span>
-    <span class="stag">التخطيط الاستراتيجي</span>
-    <span class="stag">إدارة الموردين</span>
+<!-- VIDEOS -->
+<div style="background:#0c1825">
+  <div class="section">
+    <div class="sec-eyebrow">WORK — 10 أعمال مرئية</div>
+    <div class="sec-heading">أعمالي المرئية</div>
+    <div class="vgrid" id="vgrid"></div>
   </div>
-  <div class="gdiv"></div>
-  <div class="sec-eyebrow" style="margin-bottom:16px">EDUCATION & CERTIFICATIONS</div>
-  <div class="certs">
-    <div class="cert"><div class="cdot"></div>بكالوريوس إدارة عامة — جامعة الملك عبدالعزيز</div>
-    <div class="cert"><div class="cdot"></div>دبلوم تصوير تلفزيوني — المؤسسة العامة للتدريب التقني والمهني</div>
-    <div class="cert"><div class="cdot"></div>مدير مشروع محترف PMP — 2018</div>
-    <div class="cert"><div class="cdot"></div>محترف أعمال معتمد CBP — 2024</div>
-    <div class="cert"><div class="cdot"></div>برنامج تدريب سينمائي — New York Film Academy (NYFA)</div>
-  </div>
-</section>
+</div>
 
-<section id="contact" class="wrap">
-  <div class="sec-eyebrow">CONTACT</div>
-  <div class="sec-heading">تواصل معي</div>
-  <div class="cgrid">
-    <div class="cc"><div class="cico">@</div><div><div class="clbl">البريد الإلكتروني</div><div class="cval">m.s.malki@gmail.com</div></div></div>
-    <div class="cc"><div class="cico">#</div><div><div class="clbl">الجوال</div><div class="cval">0559755500</div></div></div>
-    <div class="cc" style="grid-column:span 2"><div class="cico">📍</div><div><div class="clbl">الموقع</div><div class="cval">الرياض، المملكة العربية السعودية</div></div></div>
+<!-- SKILLS -->
+<div class="section-full">
+  <div class="section-full-inner">
+    <div class="sec-eyebrow">SKILLS</div>
+    <div class="sec-heading">المهارات</div>
+    <div class="skills">
+      <span class="stag">إدارة المشاريع PMP</span>
+      <span class="stag">Prompt Engineering</span>
+      <span class="stag">Adobe Premiere</span>
+      <span class="stag">After Effects</span>
+      <span class="stag">Final Cut Pro</span>
+      <span class="stag">AI Video Tools</span>
+      <span class="stag">Seedance 2.0</span>
+      <span class="stag">إنتاج وثائقي</span>
+      <span class="stag">تصوير 360°</span>
+      <span class="stag">Live Streaming</span>
+      <span class="stag">التخطيط الاستراتيجي</span>
+      <span class="stag">إدارة الموردين</span>
+    </div>
+    <div class="gdiv"></div>
+    <div class="sec-eyebrow" style="margin-bottom:20px">EDUCATION & CERTIFICATIONS</div>
+    <div class="certs">
+      <div class="cert"><div class="cdot"></div>بكالوريوس إدارة عامة — جامعة الملك عبدالعزيز</div>
+      <div class="cert"><div class="cdot"></div>دبلوم تصوير تلفزيوني — المؤسسة العامة للتدريب التقني والمهني</div>
+      <div class="cert"><div class="cdot"></div>مدير مشروع محترف PMP — 2018</div>
+      <div class="cert"><div class="cdot"></div>محترف أعمال معتمد CBP — 2024</div>
+      <div class="cert"><div class="cdot"></div>برنامج تدريب سينمائي — New York Film Academy (NYFA)</div>
+    </div>
   </div>
-</section>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" style="background:#0c1825">
+  <div class="section">
+    <div class="sec-eyebrow">CONTACT</div>
+    <div class="sec-heading">تواصل معي</div>
+    <div class="cgrid">
+      <div class="cc"><div class="cico">@</div><div><div class="clbl">البريد الإلكتروني</div><div class="cval">m.s.malki@gmail.com</div></div></div>
+      <div class="cc"><div class="cico">#</div><div><div class="clbl">الجوال</div><div class="cval">0559755500</div></div></div>
+      <div class="cc" style="grid-column:span 2"><div class="cico">📍</div><div><div class="clbl">الموقع</div><div class="cval">الرياض، المملكة العربية السعودية</div></div></div>
+    </div>
+  </div>
+</div>
 
 <footer>ماجد سعيد المالكي · Digital Production Specialist · الرياض 2026</footer>
 
 <script>
-var videos = [
-  {type:'yt', id:'dzTZgajbFo8', url:'https://www.youtube.com/watch?v=dzTZgajbFo8',
-   thumb:'https://img.youtube.com/vi/dzTZgajbFo8/maxresdefault.jpg'},
-  {type:'yt', id:'aw1-7o1pPnM', url:'https://www.youtube.com/watch?v=aw1-7o1pPnM',
-   thumb:'https://img.youtube.com/vi/aw1-7o1pPnM/maxresdefault.jpg'},
-  {type:'yt', id:'n8YqeLhZbSo', url:'https://www.youtube.com/watch?v=n8YqeLhZbSo',
-   thumb:'https://img.youtube.com/vi/n8YqeLhZbSo/maxresdefault.jpg'},
-  {type:'yt', id:'NStYu0FRDmU', url:'https://www.youtube.com/watch?v=NStYu0FRDmU',
-   thumb:'https://img.youtube.com/vi/NStYu0FRDmU/maxresdefault.jpg'},
-  {type:'yt', id:'d3VxEDp7fQE', url:'https://www.youtube.com/watch?v=d3VxEDp7fQE',
-   thumb:'https://img.youtube.com/vi/d3VxEDp7fQE/maxresdefault.jpg'},
-  {type:'yt', id:'QF6pn6OIkjk', url:'https://www.youtube.com/watch?v=QF6pn6OIkjk',
-   thumb:'https://img.youtube.com/vi/QF6pn6OIkjk/maxresdefault.jpg'},
-  {type:'yt', id:'yocn7nV-mcY', url:'https://www.youtube.com/watch?v=yocn7nV-mcY',
-   thumb:'https://img.youtube.com/vi/yocn7nV-mcY/maxresdefault.jpg'},
-  {type:'x', url:'https://x.com/kacst/status/2031839157450866736',
-   thumb:'https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=640&q=80'},
-  {type:'x', url:'https://x.com/kacst/status/2006443567242236347',
-   thumb:'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=640&q=80'},
-  {type:'x', url:'https://x.com/kacst/status/2015724373550698935',
-   thumb:'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=640&q=80'}
+var videos=[
+  {type:'yt',url:'https://www.youtube.com/watch?v=dzTZgajbFo8',thumb:'https://img.youtube.com/vi/dzTZgajbFo8/maxresdefault.jpg'},
+  {type:'yt',url:'https://www.youtube.com/watch?v=aw1-7o1pPnM',thumb:'https://img.youtube.com/vi/aw1-7o1pPnM/maxresdefault.jpg'},
+  {type:'yt',url:'https://www.youtube.com/watch?v=n8YqeLhZbSo',thumb:'https://img.youtube.com/vi/n8YqeLhZbSo/maxresdefault.jpg'},
+  {type:'yt',url:'https://www.youtube.com/watch?v=NStYu0FRDmU',thumb:'https://img.youtube.com/vi/NStYu0FRDmU/maxresdefault.jpg'},
+  {type:'yt',url:'https://www.youtube.com/watch?v=d3VxEDp7fQE',thumb:'https://img.youtube.com/vi/d3VxEDp7fQE/maxresdefault.jpg'},
+  {type:'yt',url:'https://www.youtube.com/watch?v=QF6pn6OIkjk',thumb:'https://img.youtube.com/vi/QF6pn6OIkjk/maxresdefault.jpg'},
+  {type:'yt',url:'https://www.youtube.com/watch?v=yocn7nV-mcY',thumb:'https://img.youtube.com/vi/yocn7nV-mcY/maxresdefault.jpg'},
+  {type:'x',url:'https://x.com/kacst/status/2031839157450866736',thumb:'https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=640&q=80'},
+  {type:'x',url:'https://x.com/kacst/status/2006443567242236347',thumb:'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=640&q=80'},
+  {type:'x',url:'https://x.com/kacst/status/2015724373550698935',thumb:'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=640&q=80'}
 ];
-
-var html = '';
+var html='';
 videos.forEach(function(v){
-  var badge = v.type==='yt'
-    ? '<span class="vbadge-yt">YouTube</span>'
-    : '<span class="vbadge-x">X / Twitter</span>';
-  var brand = v.type==='yt'
-    ? '<div class="vbrand vbrand-yt">&#9654;</div>'
-    : '<div class="vbrand vbrand-x">&#120143;</div>';
-  var hint = v.type==='yt' ? '' : '<span class="vlink-hint">افتح في X ↗</span>';
-
-  html += '<a class="vcard" href="'+v.url+'" target="_blank" rel="noopener">'
-    + '<div class="vthumb">'
-    + '<img src="'+v.thumb+'" alt="" loading="lazy" onerror="this.src=\'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=640&q=75\'">'
-    + '<div class="voverlay"><div class="vplay"><div class="vplay-tri"></div></div></div>'
-    + brand
-    + '</div>'
-    + '<div class="vfoot">'+badge+hint+'</div>'
-    + '</a>';
+  var badge=v.type==='yt'?'<span class="vbadge-yt">YouTube</span>':'<span class="vbadge-x">X / Twitter</span>';
+  var brand=v.type==='yt'?'<div class="vbrand vbrand-yt">&#9654;</div>':'<div class="vbrand vbrand-x">&#120143;</div>';
+  var hint=v.type==='x'?'<span class="vlink-hint">افتح في X ↗</span>':'';
+  html+='<a class="vcard" href="'+v.url+'" target="_blank" rel="noopener">'
+    +'<div class="vthumb"><img src="'+v.thumb+'" alt="" loading="lazy" onerror="this.src=\'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=640&q=75\'">'
+    +'<div class="voverlay"><div class="vplay"><div class="vplay-tri"></div></div></div>'+brand+'</div>'
+    +'<div class="vfoot">'+badge+hint+'</div>'
+    +'</a>';
 });
-document.getElementById('vgrid').innerHTML = html;
+document.getElementById('vgrid').innerHTML=html;
 </script>
 </body>
 </html>

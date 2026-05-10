@@ -5,366 +5,275 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ماجد سعيد المالكي — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:#0b1520;color:#d8e4f0;font-family:'Tajawal',sans-serif;overflow-x:hidden}
-:root{--blue:#7ab8e0;--blue2:#4a9fd4;--blue3:#2a6496;--muted:#6a9fc0;--dim:#3a6a8a;--bdr:rgba(255,255,255,0.07)}
+:root{--blue:#7ab8e0;--blue2:#4a9fd4;--blue3:#2a6496;--muted:#8ab8d4;--dim:#5a8aaa;--bdr:rgba(255,255,255,0.08)}
 
-/* ── CENTER WRAPPER ── */
-.wrap{width:100%;max-width:1020px;margin:0 auto;padding:clamp(56px,7vw,92px) clamp(22px,5vw,56px)}
+.wrap{width:100%;max-width:1020px;margin:0 auto;padding:clamp(52px,7vw,88px) clamp(24px,5vw,54px)}
 .bg-dark{background:#0c1825}
-.bg-alt{background:rgba(255,255,255,0.022)}
+.bg-alt{background:rgba(255,255,255,.025)}
 
-/* ── HERO ── */
-.hero{
-  min-height:100vh;
-  background:linear-gradient(155deg,#071220 0%,#0e2240 40%,#163660 70%,#0a1e35 100%);
+/* ══ HERO ══ */
+.hero{min-height:100vh;background:linear-gradient(155deg,#071220 0%,#0e2240 40%,#163660 70%,#0a1e35 100%);
   display:flex;align-items:center;justify-content:center;
-  padding:70px 24px 56px;position:relative;overflow:hidden;text-align:center;
-}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(30,90,160,.2),transparent 70%)}
-.hero-inner{position:relative;z-index:1;max-width:820px;margin:0 auto}
-
-/* hero name bilingual */
-.hero-name-ar{font-family:'Playfair Display',serif;font-size:clamp(40px,7vw,76px);font-weight:900;color:#fff;line-height:1.05;direction:rtl}
-.hero-name-en{font-family:'Playfair Display',serif;font-size:clamp(22px,3.5vw,38px);font-weight:400;color:var(--blue);line-height:1.2;direction:ltr;margin-top:6px;font-style:italic}
-.hero-eyebrow{font-size:10px;letter-spacing:5px;color:#5a9fd4;text-transform:uppercase;margin-bottom:20px;font-family:'Inter',sans-serif}
-.hero-role-ar{font-size:clamp(13px,1.8vw,16px);color:var(--muted);margin-top:14px;direction:rtl;font-family:'Tajawal',sans-serif}
-.hero-role-en{font-size:clamp(11px,1.5vw,14px);color:#3a6a8a;margin-top:6px;direction:ltr;font-family:'Inter',sans-serif;font-weight:300}
-
-.hero-stats{display:flex;justify-content:center;gap:clamp(16px,4vw,52px);flex-wrap:wrap;
-  margin-top:44px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.08)}
+  padding:70px 24px 56px;position:relative;overflow:hidden;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(30,90,160,.18),transparent 70%)}
+.hi{position:relative;z-index:1;max-width:820px;margin:0 auto}
+.ey{font-size:11px;letter-spacing:5px;color:#5a9fd4;text-transform:uppercase;margin-bottom:22px;font-family:'Inter',sans-serif}
+.hn-ar{font-family:'Tajawal',sans-serif;font-size:clamp(40px,8vw,78px);font-weight:800;color:#ffffff;line-height:1.1;direction:rtl;text-shadow:0 2px 24px rgba(74,159,212,.25)}
+.hn-en{font-family:'Inter',sans-serif;font-size:clamp(17px,3.5vw,32px);font-weight:300;color:#7ab8e0;margin-top:8px;direction:ltr;letter-spacing:1.5px}
+.hr-ar{font-size:clamp(14px,2vw,17px);color:#8ab8d4;margin-top:16px;direction:rtl;line-height:1.7;font-weight:400}
+.hr-en{font-size:clamp(12px,1.6vw,15px);color:#4a7a9a;margin-top:6px;direction:ltr;font-family:'Inter',sans-serif;font-weight:300}
+.hstats{display:flex;justify-content:center;gap:clamp(18px,5vw,56px);flex-wrap:wrap;margin-top:46px;padding-top:34px;border-top:1px solid rgba(255,255,255,.09)}
 .hs{text-align:center}
-.hs .n{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,50px);font-weight:700;color:var(--blue);line-height:1}
-.hs .l-ar{font-size:11px;color:var(--dim);direction:rtl;margin-top:4px;font-family:'Tajawal',sans-serif}
-.hs .l-en{font-size:10px;color:#1e3a52;direction:ltr;font-family:'Inter',sans-serif;letter-spacing:1px}
-.scroll-btn{width:42px;height:42px;border:1px solid rgba(255,255,255,.18);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);font-size:18px;text-decoration:none;transition:all .3s;margin:34px auto 0}
-.scroll-btn:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.hs .n{font-family:'Tajawal',sans-serif;font-size:clamp(28px,5.5vw,50px);font-weight:700;color:#7ab8e0;line-height:1}
+.hs .la{font-size:13px;color:#5a8aaa;margin-top:5px;font-family:'Tajawal',sans-serif}
+.hs .le{font-size:12px;color:#2a5070;direction:ltr;font-family:'Inter',sans-serif}
+.sbtn{width:42px;height:42px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);font-size:18px;text-decoration:none;transition:all .3s;margin:34px auto 0}
+.sbtn:hover{border-color:rgba(255,255,255,.55);color:#fff}
 
-/* ── SECTION EYEBROW ── */
-.sec-label{
-  display:flex;align-items:center;gap:14px;margin-bottom:10px;
-}
-.sec-label-ar{font-size:10px;letter-spacing:3px;color:var(--blue3);text-transform:uppercase;font-family:'Tajawal',sans-serif;direction:rtl}
-.sec-label-en{font-size:10px;letter-spacing:3px;color:#1e3a52;text-transform:uppercase;font-family:'Inter',sans-serif;direction:ltr}
-.sec-label-line{flex:1;height:1px;background:rgba(42,100,150,.2)}
-.sec-label-line-s{width:24px;height:1px;background:rgba(42,100,150,.4);flex-shrink:0}
+/* ══ SECTION LABEL ══ */
+.slbl{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.slbl-ar{font-size:12px;letter-spacing:2px;color:#4a9fd4;font-family:'Tajawal',sans-serif;font-weight:600}
+.slbl-en{font-size:11px;letter-spacing:3px;color:#1e3a52;font-family:'Inter',sans-serif;text-transform:uppercase}
+.slbl-line{flex:1;height:1px;background:rgba(42,100,150,.2)}
+.slbl-dot{width:24px;height:1px;background:rgba(42,100,150,.5);flex-shrink:0}
 
-/* ── BILINGUAL HEADING ── */
-.bi-heading{margin-bottom:28px}
-.bi-heading .ar{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,46px);font-weight:700;color:#e8f0f8;direction:rtl;line-height:1.15}
-.bi-heading .en{font-family:'Inter',sans-serif;font-size:clamp(13px,1.8vw,17px);font-weight:300;color:#2a5570;direction:ltr;margin-top:6px;letter-spacing:.5px}
+/* ══ BILINGUAL HEADING ══ */
+.bh{margin-bottom:28px}
+.bh .ar{font-family:'Tajawal',sans-serif;font-weight:800;font-size:clamp(28px,4.5vw,46px);color:#d0e8f8;direction:rtl;line-height:1.15}
+.bh .en{font-family:'Inter',sans-serif;font-size:clamp(14px,2vw,18px);font-weight:400;color:#4a9fd4;direction:ltr;margin-top:6px}
 
-/* ── TWO-COLUMN BILINGUAL ── */
-.bi-grid{display:grid;grid-template-columns:1fr 1px 1fr;gap:0;align-items:start}
-.bi-line{background:rgba(255,255,255,.07);align-self:stretch;min-height:100px}
-.col-ar{padding-left:40px;direction:rtl;text-align:right}
-.col-en{padding-right:40px;direction:ltr;text-align:left;font-family:'Inter',sans-serif}
+/* ══ TWO COLUMN ══ */
+.bigrid{display:grid;grid-template-columns:1fr 1px 1fr;gap:0;align-items:start}
+.biline{background:rgba(255,255,255,.07);align-self:stretch;min-height:60px}
+.car{padding-left:40px;direction:rtl;text-align:right}
+.cen{padding-right:40px;direction:ltr;text-align:left;font-family:'Inter',sans-serif}
+.tar{font-size:clamp(13px,1.7vw,16px);color:#8ab8d4;line-height:1.95;font-family:'Tajawal',sans-serif}
+.ten{font-size:clamp(12px,1.6vw,15px);color:#5a8aaa;line-height:1.95;font-weight:300}
 
-.col-text-ar{font-size:clamp(13px,1.6vw,15px);color:var(--muted);line-height:2;font-family:'Tajawal',sans-serif}
-.col-text-en{font-size:clamp(12px,1.5vw,14px);color:#4a7a9a;line-height:2;font-weight:300}
+/* ══ STAT CARDS ══ */
+.scards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.scard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:20px 14px;text-align:center}
+.scard .n{font-family:'Tajawal',sans-serif;font-size:clamp(22px,3vw,32px);font-weight:700;color:#7ab8e0}
+.scard .la{font-size:13px;color:#5a8aaa;direction:rtl;margin-top:5px}
+.scard .le{font-size:12px;color:#2a5070;direction:ltr;font-family:'Inter',sans-serif;margin-top:2px}
 
-/* ── STAT CARDS (shared, spans full width) ── */
-.stat-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
-.scard{background:rgba(255,255,255,.04);border:1px solid var(--bdr);border-radius:12px;padding:18px 14px;text-align:center}
-.scard .n{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,32px);font-weight:700;color:var(--blue)}
-.scard .l-ar{font-size:11px;color:var(--dim);direction:rtl;margin-top:4px;font-family:'Tajawal',sans-serif}
-.scard .l-en{font-size:9px;color:#1e3a52;direction:ltr;font-family:'Inter',sans-serif;letter-spacing:.5px;margin-top:2px}
+/* ══ EXPERIENCE ══ */
+.exp-section{display:flex;flex-direction:column}
+.exp-card{display:grid;grid-template-columns:1fr 44px 1fr;gap:0;padding:30px 0;border-bottom:1px solid rgba(42,100,150,.12)}
+.exp-card:last-child{border-bottom:none}
+.exp-timeline{display:flex;flex-direction:column;align-items:center;padding-top:5px}
+.exp-dot{width:12px;height:12px;border-radius:50%;background:#1a6aaa;border:2px solid #4a9fd4;flex-shrink:0}
+.exp-line{width:1px;background:rgba(42,100,150,.25);flex:1;margin-top:6px}
+.exp-ar{padding-left:22px;direction:rtl;text-align:right}
+.exp-en{padding-right:22px;direction:ltr;text-align:left;font-family:'Inter',sans-serif}
+.edt{font-size:11px;color:#4a9fd4;letter-spacing:1.5px;margin-bottom:6px;font-weight:500}
+.exp-ar .edt{font-family:'Tajawal',sans-serif}
+.exp-en .edt{font-family:'Inter',sans-serif}
+.erar{font-family:'Tajawal',sans-serif;font-size:clamp(16px,2.2vw,21px);font-weight:700;color:#c8e0f0;margin-bottom:4px}
+.eren{font-family:'Inter',sans-serif;font-size:clamp(14px,2vw,18px);font-weight:600;color:#c8e0f0;margin-bottom:4px}
+.eorg{font-size:12px;color:#4a7fa5;margin-bottom:10px;line-height:1.5}
+.exp-ar .eorg{font-family:'Tajawal',sans-serif}
+.exp-en .eorg{font-family:'Inter',sans-serif;font-weight:300}
+.eul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.exp-ar .eul li{font-size:clamp(12px,1.4vw,14px);color:#5a8aaa;line-height:1.7;padding-right:13px;position:relative;font-family:'Tajawal',sans-serif}
+.exp-ar .eul li::before{content:'◆';position:absolute;right:0;font-size:5px;color:#2a6496;top:7px}
+.exp-en .eul li{font-size:clamp(11px,1.3vw,13px);color:#5a8aaa;line-height:1.7;padding-left:13px;position:relative;font-weight:300}
+.exp-en .eul li::before{content:'◆';position:absolute;left:0;font-size:5px;color:#2a6496;top:7px}
 
-/* ── TIMELINE ── */
-.tl{display:flex;flex-direction:column;gap:0}
-.tli{display:flex;gap:14px;padding-bottom:32px}
-.col-ar .tli{flex-direction:row-reverse}
-.tl-l{display:flex;flex-direction:column;align-items:center;width:12px;flex-shrink:0;padding-top:5px}
-.tl-dot{width:11px;height:11px;border-radius:50%;background:#1a6aaa;border:2px solid var(--blue2);flex-shrink:0}
-.tl-line{width:1px;background:rgba(42,100,150,.25);flex:1;margin-top:5px}
-.tl-b{flex:1}
-.tl-date{font-size:10px;color:var(--blue3);letter-spacing:1.5px;margin-bottom:5px}
-.col-ar .tl-date{font-family:'Tajawal',sans-serif}
-.col-en .tl-date{font-family:'Inter',sans-serif}
-.tl-role{font-family:'Playfair Display',serif;font-size:clamp(15px,2vw,20px);font-weight:700;color:#c8dcea;margin-bottom:3px}
-.tl-org{font-size:12px;color:#4a7fa5;margin-bottom:8px}
-.col-en .tl-org{font-family:'Inter',sans-serif;font-weight:300}
-.tl-ul{list-style:none;display:flex;flex-direction:column;gap:4px}
-.col-ar .tl-ul li{font-size:clamp(11px,1.3vw,13px);color:#4a7fa5;line-height:1.65;padding-right:13px;position:relative;font-family:'Tajawal',sans-serif}
-.col-ar .tl-ul li::before{content:'◆';position:absolute;right:0;font-size:5px;color:var(--blue3);top:6px}
-.col-en .tl-ul li{font-size:clamp(11px,1.2vw,12px);color:#4a7fa5;line-height:1.65;padding-left:13px;position:relative;font-family:'Inter',sans-serif;font-weight:300}
-.col-en .tl-ul li::before{content:'◆';position:absolute;left:0;font-size:5px;color:var(--blue3);top:6px}
-
-/* ── VIDEOS — FULL WIDTH ── */
-.vid-title{text-align:center;margin-bottom:32px}
-.vid-title .ar{font-family:'Playfair Display',serif;font-size:clamp(26px,3.5vw,40px);font-weight:700;color:#e8f0f8}
-.vid-title .en{font-family:'Inter',sans-serif;font-size:clamp(12px,1.5vw,15px);color:#2a5570;font-weight:300;margin-top:6px}
+/* ══ VIDEOS ══ */
+.vtitle{text-align:center;margin-bottom:28px}
+.vtitle .ar{font-family:'Tajawal',sans-serif;font-size:clamp(26px,4vw,40px);font-weight:700;color:#d0e8f8}
+.vtitle .en{font-family:'Inter',sans-serif;font-size:clamp(12px,1.6vw,15px);color:#2a5570;font-weight:300;margin-top:7px}
 .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .vcard{display:block;text-decoration:none;background:#0d1e30;border-radius:11px;overflow:hidden;border:1px solid var(--bdr);transition:border-color .25s,transform .25s}
 .vcard:hover{border-color:rgba(74,159,212,.45);transform:translateY(-3px)}
 .vthumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0a1828}
 .vthumb img{width:100%;height:100%;object-fit:cover;filter:grayscale(10%);transition:transform .4s,filter .35s}
 .vcard:hover .vthumb img{transform:scale(1.06);filter:none}
-.vovl{position:absolute;inset:0;background:rgba(7,18,32,.4);display:flex;align-items:center;justify-content:center;transition:.3s}
+.vovl{position:absolute;inset:0;background:rgba(7,18,32,.42);display:flex;align-items:center;justify-content:center;transition:.3s}
 .vcard:hover .vovl{background:rgba(7,18,32,.08)}
 .vplay{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;transition:transform .25s;box-shadow:0 4px 18px rgba(0,0,0,.4)}
 .vcard:hover .vplay{transform:scale(1.12)}
 .vtri{width:0;height:0;border:8px solid transparent;border-left:15px solid #0b1520;margin-right:-3px}
-.vbrand{position:absolute;top:9px;right:9px;width:27px;height:27px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;font-family:Arial,sans-serif}
+.vbrand{position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;font-family:Arial,sans-serif}
 .yt-b{background:#f00;color:#fff}.x-b{background:#000;color:#fff}
 .vfoot{padding:10px 12px;display:flex;align-items:center;justify-content:space-between}
-.vby{font-size:10px;padding:2px 8px;border-radius:7px;background:rgba(255,0,0,.12);color:#f55;font-weight:600}
-.vbx{font-size:10px;padding:2px 8px;border-radius:7px;background:rgba(255,255,255,.07);color:#aaa;font-weight:600}
-.vhint{font-size:10px;color:var(--blue3);font-family:'Inter',sans-serif}
+.vby{font-size:11px;padding:3px 9px;border-radius:7px;background:rgba(255,0,0,.12);color:#f55;font-weight:600}
+.vbx{font-size:11px;padding:3px 9px;border-radius:7px;background:rgba(255,255,255,.07);color:#aaa;font-weight:600}
+.vhint{font-size:11px;color:#2a6496;font-family:'Inter',sans-serif}
 
-/* ── SKILLS (shared tags, one grid) ── */
-.skills-wrap{display:grid;grid-template-columns:1fr 1px 1fr;gap:0;align-items:start}
-.sk-ar{padding-left:40px;direction:rtl}
-.sk-en{padding-right:40px;direction:ltr}
-.sk-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-.sk-ar .sk-tags{justify-content:flex-end}
-.sk-en .sk-tags{justify-content:flex-start}
-.stag{padding:8px 16px;background:rgba(26,80,128,.15);border:1px solid rgba(26,80,128,.35);border-radius:24px;font-size:clamp(11px,1.3vw,13px);color:#6ab0d8;font-weight:500}
-.sk-ar .stag{font-family:'Tajawal',sans-serif}
-.sk-en .stag{font-family:'Inter',sans-serif;font-weight:400}
-
-.gdiv{height:1px;background:rgba(42,100,150,.22);margin:24px 0}
+/* ══ SKILLS ══ */
+.swrap{display:grid;grid-template-columns:1fr 1px 1fr;gap:0;align-items:start}
+.sar{padding-left:40px;direction:rtl}
+.sen{padding-right:40px;direction:ltr}
+.stags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.sar .stags{justify-content:flex-end}
+.stag{padding:8px 16px;background:rgba(26,80,128,.18);border:1px solid rgba(74,159,212,.25);border-radius:23px;font-size:13px;color:#7ab8e0;font-weight:500}
+.sar .stag{font-family:'Tajawal',sans-serif}
+.sen .stag{font-family:'Inter',sans-serif;font-weight:400}
+.gdiv{height:1px;background:rgba(42,100,150,.2);margin:22px 0}
 .certs{display:flex;flex-direction:column}
-.cert{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:clamp(11px,1.4vw,13px);color:#5a8aaa;line-height:1.55}
+.cert{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:clamp(12px,1.4vw,14px);color:#6a9ab8;line-height:1.6}
 .cdot{width:6px;height:6px;background:#1a6aaa;border-radius:50%;flex-shrink:0;margin-top:5px}
-.sk-ar .cert{font-family:'Tajawal',sans-serif}
-.sk-en .cert{font-family:'Inter',sans-serif;font-weight:300}
+.sar .cert{font-family:'Tajawal',sans-serif}
+.sen .cert{font-family:'Inter',sans-serif;font-weight:300}
 
-/* ── CONTACT ── */
-.contact-split{display:grid;grid-template-columns:1fr 1px 1fr;gap:0}
-.ct-ar{padding-left:40px;direction:rtl}
-.ct-en{padding-right:40px;direction:ltr}
-.cgrid-ar{display:grid;grid-template-columns:1fr 1fr;gap:10px;direction:rtl}
-.cgrid-en{display:grid;grid-template-columns:1fr 1fr;gap:10px;direction:ltr}
-.cc{display:flex;align-items:center;gap:12px;padding:14px 16px;background:rgba(255,255,255,.03);border:1px solid var(--bdr);border-radius:10px;transition:.2s}
+/* ══ CONTACT ══ */
+.ct3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cc{display:flex;align-items:center;gap:13px;padding:17px 20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:11px;transition:.2s}
 .cc:hover{border-color:rgba(74,159,212,.35)}
-.cico{width:36px;height:36px;background:rgba(26,80,128,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;color:var(--blue2)}
-.clbl{font-size:9px;color:#2a5070;margin-bottom:3px;letter-spacing:1px}
-.ct-ar .clbl{font-family:'Tajawal',sans-serif}
-.ct-en .clbl{font-family:'Inter',sans-serif}
-.cval{font-size:clamp(11px,1.4vw,13px);font-weight:500;color:#8abcd8}
-.ct-ar .cval{font-family:'Tajawal',sans-serif}
-.ct-en .cval{font-family:'Inter',sans-serif}
+.cico{width:38px;height:38px;background:rgba(26,80,128,.25);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;color:#4a9fd4}
+.clbl{font-size:12px;color:#4a7090;margin-bottom:4px;font-family:'Tajawal',sans-serif}
+.cval{font-size:clamp(12px,1.4vw,14px);font-weight:500;color:#8abcd8;font-family:'Inter',sans-serif}
 
-/* ── FOOTER ── */
+/* ══ FOOTER ══ */
 footer{padding:28px 24px;border-top:1px solid rgba(255,255,255,.06);background:rgba(0,0,0,.2);text-align:center}
-.foot-inner{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap}
-.foot-ar{font-family:'Tajawal',sans-serif;font-size:13px;color:#2a5070;direction:rtl}
-.foot-sep{color:#1a3a5a;font-size:16px}
-.foot-en{font-family:'Inter',sans-serif;font-size:12px;color:#1e3a52;direction:ltr;font-weight:300}
+.fi{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.far{font-family:'Tajawal',sans-serif;font-size:13px;color:#2a5070;direction:rtl}
+.fen{font-family:'Inter',sans-serif;font-size:12px;color:#1e3a52;direction:ltr;font-weight:300}
 
-/* ── RESPONSIVE ── */
-@media(max-width:700px){
-  /* hero */
-  .hero-name-ar{font-size:clamp(36px,10vw,56px)}
-  .hero-name-en{font-size:clamp(18px,5vw,28px)}
-  /* collapse all bi-grids to single column */
-  .bi-grid,.skills-wrap,.contact-split{grid-template-columns:1fr;gap:0}
-  .bi-line,.sk-line,.ct-line{display:none}
-  .col-ar,.col-en{padding:0}
-  .sk-ar,.sk-en{padding:0}
-  .ct-ar,.ct-en{padding:0}
-  /* arabic section first, then english below */
-  .col-ar,.sk-ar,.ct-ar{margin-bottom:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08)}
-  /* stat cards 2 cols on mobile */
-  .stat-cards{grid-template-columns:1fr 1fr}
-  .scard .n{font-size:clamp(24px,6vw,34px)}
-  .scard .l-ar{font-size:13px}
-  .scard .l-en{font-size:11px}
-  /* timeline readable on mobile */
-  .col-ar .tli{flex-direction:row}
-  .tl-role{font-size:clamp(17px,4.5vw,22px)}
-  .tl-org{font-size:13px}
-  .col-ar .tl-ul li,.col-en .tl-ul li{font-size:13px;line-height:1.7}
-  /* skills tags bigger */
-  .stag{font-size:13px;padding:8px 16px}
-  .sk-ar .sk-tags,.sk-en .sk-tags{justify-content:flex-start}
-  /* certs bigger */
-  .cert{font-size:13px}
-  /* video 2 cols */
+/* ══ RESPONSIVE ══ */
+@media(max-width:720px){
+  .bigrid,.swrap,.exp-card{grid-template-columns:1fr;gap:0}
+  .biline,.exp-timeline{display:none}
+  .car,.sar{padding:0;margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .cen,.sen{padding:0}
+  .exp-ar{padding:0;direction:rtl;text-align:right;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.06)}
+  .exp-en{padding:0;direction:ltr;text-align:left}
+  .exp-card{padding:24px 0}
+  .scards{grid-template-columns:1fr 1fr}
+  .ct3{grid-template-columns:1fr}
   .vgrid{grid-template-columns:1fr 1fr}
-  /* contact */
-  .cgrid-ar,.cgrid-en{grid-template-columns:1fr}
-  .contact-3{grid-template-columns:1fr!important}
-  .cval{font-size:14px}
-  .clbl{font-size:11px}
+  .scard .n{font-size:clamp(24px,7vw,34px)}
+  .stag{font-size:14px}
+  .cert{font-size:14px}
 }
-@media(max-width:420px){
-  .vgrid{grid-template-columns:1fr}
-  .stat-cards{grid-template-columns:1fr 1fr}
-}
+@media(max-width:400px){.vgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
-<!-- ══ HERO ══ -->
+<!-- HERO -->
 <section class="hero">
-  <div class="hero-inner">
-    <div class="hero-eyebrow">Portfolio · بورتفوليو · 2026</div>
-    <div class="hero-name-ar">ماجد سعيد <span style="color:var(--blue)">المالكي</span></div>
-    <div class="hero-name-en">Majed Saeed Al-Malki</div>
-    <div class="hero-role-ar">أخصائي إدارة إنتاج رقمي · صانع أفلام · مبتكر في الذكاء الاصطناعي</div>
-    <div class="hero-role-en">Digital Production Manager · Filmmaker · AI Innovator</div>
-    <div class="hero-stats">
-      <div class="hs"><div class="n">15+</div><div class="l-ar">سنة خبرة</div><div class="l-en">Years Exp.</div></div>
-      <div class="hs"><div class="n">50+</div><div class="l-ar">حملة رقمية</div><div class="l-en">Campaigns</div></div>
-      <div class="hs"><div class="n">G20</div><div class="l-ar">أفلام القمة</div><div class="l-en">Summit Films</div></div>
-      <div class="hs"><div class="n">LEAP</div><div class="l-ar">٢٣ & ٢٤</div><div class="l-en">23 & 24</div></div>
+  <div class="hi">
+    <div class="ey">Portfolio · بورتفوليو · 2026</div>
+    <div class="hn-ar">ماجد سعيد المالكي</div>
+    <div class="hn-en">Majed Saeed Al-Malki</div>
+    <div class="hr-ar">أخصائي إدارة إنتاج رقمي · صانع أفلام · مبتكر في الذكاء الاصطناعي</div>
+    <div class="hr-en">Digital Production Manager · Filmmaker · AI Innovator</div>
+    <div class="hstats">
+      <div class="hs"><div class="n">15+</div><div class="la">سنة خبرة</div><div class="le">Years Exp.</div></div>
+      <div class="hs"><div class="n">50+</div><div class="la">حملة رقمية</div><div class="le">Campaigns</div></div>
+      <div class="hs"><div class="n">G20</div><div class="la">أفلام القمة</div><div class="le">Summit Films</div></div>
+      <div class="hs"><div class="n">LEAP</div><div class="la">٢٣ & ٢٤</div><div class="le">23 & 24</div></div>
     </div>
-    <a class="scroll-btn" href="#about">↓</a>
+    <a class="sbtn" href="#about">↓</a>
   </div>
 </section>
 
-<!-- ══ ABOUT ══ -->
+<!-- ABOUT -->
 <div class="bg-dark" id="about">
   <div class="wrap">
-    <div class="sec-label">
-      <span class="sec-label-ar">عني</span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-line"></span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-en">ABOUT ME</span>
+    <div class="slbl"><span class="slbl-ar">عني</span><span class="slbl-dot"></span><span class="slbl-line"></span><span class="slbl-dot"></span><span class="slbl-en">ABOUT ME</span></div>
+    <div class="bh"><div class="ar">من أنا</div><div class="en">Who I Am</div></div>
+    <div class="bigrid">
+      <div class="car"><div class="tar">أخصائي إدارة إنتاج رقمي وصانع أفلام بخبرة تتجاوز 15 عاماً في التخطيط الإعلامي والحملات التسويقية وقيادة الفرق التقنية والإبداعية. متميز في دمج تقنيات الذكاء الاصطناعي الناشئة لتطوير حلول إعلامية رائدة وضمان أعلى معايير الجودة.</div></div>
+      <div class="biline"></div>
+      <div class="cen"><div class="ten">A Digital Production Manager and filmmaker with over 15 years of experience in media planning, marketing campaigns, and leading creative teams. Expert at integrating emerging AI technologies to deliver pioneering media solutions at the highest quality standards.</div></div>
     </div>
-    <div class="bi-heading">
-      <div class="ar">من أنا</div>
-      <div class="en">Who I Am</div>
-    </div>
-    <div class="bi-grid">
-      <div class="col-ar">
-        <div class="col-text-ar">أخصائي إدارة إنتاج رقمي وصانع أفلام بخبرة تتجاوز 15 عاماً في التخطيط الإعلامي والحملات التسويقية وقيادة الفرق التقنية والإبداعية. متميز في دمج تقنيات الذكاء الاصطناعي الناشئة لتطوير حلول إعلامية رائدة وضمان أعلى معايير الجودة.</div>
-      </div>
-      <div class="bi-line"></div>
-      <div class="col-en">
-        <div class="col-text-en">A Digital Production Manager and filmmaker with over 15 years of experience in media planning, marketing campaigns, and leading creative teams. Expert at integrating emerging AI technologies to deliver pioneering media solutions at the highest quality standards.</div>
-      </div>
-    </div>
-    <!-- shared cards -->
-    <div class="stat-cards">
-      <div class="scard"><div class="n">50+</div><div class="l-ar">حملة ناجحة</div><div class="l-en">Campaigns</div></div>
-      <div class="scard"><div class="n">15+</div><div class="l-ar">سنة خبرة</div><div class="l-en">Years Exp.</div></div>
-      <div class="scard"><div class="n">G20</div><div class="l-ar">أفلام S20</div><div class="l-en">S20 Films</div></div>
-      <div class="scard"><div class="n">360°</div><div class="l-ar">تصوير + AI</div><div class="l-en">Video + AI</div></div>
+    <div class="scards">
+      <div class="scard"><div class="n">50+</div><div class="la">حملة ناجحة</div><div class="le">Campaigns</div></div>
+      <div class="scard"><div class="n">15+</div><div class="la">سنة خبرة</div><div class="le">Years Exp.</div></div>
+      <div class="scard"><div class="n">G20</div><div class="la">أفلام S20</div><div class="le">S20 Films</div></div>
+      <div class="scard"><div class="n">360°</div><div class="la">تصوير + AI</div><div class="le">Video + AI</div></div>
     </div>
   </div>
 </div>
 
-<!-- ══ EXPERIENCE ══ -->
+<!-- EXPERIENCE -->
 <div class="bg-alt">
   <div class="wrap">
-    <div class="sec-label">
-      <span class="sec-label-ar">الخبرة</span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-line"></span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-en">EXPERIENCE</span>
-    </div>
-    <div class="bi-heading"><div class="ar">المسار المهني</div><div class="en">Career Path</div></div>
-    <div class="bi-grid">
-      <!-- AR -->
-      <div class="col-ar">
-        <div class="tl">
-          <div class="tli">
-            <div class="tl-b">
-              <div class="tl-date">٢٠٢٦ — حتى الآن</div>
-              <div class="tl-role">مشارك ومبتكر تقني</div>
-              <div class="tl-org">معسكر الابتكار الإعلامي</div>
-              <ul class="tl-ul">
-                <li>تطوير منصة AI للدبلجة والقص الآلي</li>
-                <li>بناء نموذج أولي لأتمتة تحرير الفيديو</li>
-              </ul>
-            </div>
-            <div class="tl-l"><div class="tl-dot"></div><div class="tl-line"></div></div>
-          </div>
-          <div class="tli">
-            <div class="tl-b">
-              <div class="tl-date">٢٠٠٨ — حتى الآن</div>
-              <div class="tl-role">أخصائي إدارة إنتاج رقمي</div>
-              <div class="tl-org">مدينة الملك عبدالعزيز للعلوم والتقنية — كاكست</div>
-              <ul class="tl-ul">
-                <li>قيادة إنتاج الأفلام الوثائقية والحملات الإعلامية</li>
-                <li>إدارة أكثر من 50 حملة رقمية عالية التأثير</li>
-                <li>أفلام قمة G20 ومؤتمر LEAP 23 & 24</li>
-                <li>ريادة تصوير 360° والذكاء الاصطناعي في الإنتاج</li>
-              </ul>
-            </div>
-            <div class="tl-l"><div class="tl-dot"></div></div>
-          </div>
+    <div class="slbl"><span class="slbl-ar">الخبرة</span><span class="slbl-dot"></span><span class="slbl-line"></span><span class="slbl-dot"></span><span class="slbl-en">EXPERIENCE</span></div>
+    <div class="bh"><div class="ar">المسار المهني</div><div class="en">Career Path</div></div>
+    <div class="exp-section">
+      <div class="exp-card">
+        <div class="exp-ar">
+          <div class="edt">٢٠٢٦ — حتى الآن</div>
+          <div class="erar">مشارك ومبتكر تقني</div>
+          <div class="eorg">معسكر الابتكار الإعلامي</div>
+          <ul class="eul">
+            <li>تطوير منصة AI للدبلجة والقص الآلي للفيديوهات</li>
+            <li>بناء نموذج أولي لأتمتة عمليات تحرير الفيديو</li>
+          </ul>
+        </div>
+        <div class="exp-timeline"><div class="exp-dot"></div><div class="exp-line"></div></div>
+        <div class="exp-en">
+          <div class="edt">2026 — Present</div>
+          <div class="eren">Technical Innovator</div>
+          <div class="eorg">Media Innovation Camp</div>
+          <ul class="eul">
+            <li>Developed an AI platform for automated dubbing & video clipping</li>
+            <li>Built a prototype to automate video editing workflows</li>
+          </ul>
         </div>
       </div>
-      <div class="bi-line"></div>
-      <!-- EN -->
-      <div class="col-en">
-        <div class="tl">
-          <div class="tli">
-            <div class="tl-l"><div class="tl-dot"></div><div class="tl-line"></div></div>
-            <div class="tl-b">
-              <div class="tl-date">2026 — Present</div>
-              <div class="tl-role">Technical Innovator</div>
-              <div class="tl-org">Media Innovation Camp</div>
-              <ul class="tl-ul">
-                <li>Developed an AI platform for automated dubbing & clipping</li>
-                <li>Built a prototype to automate video editing workflows</li>
-              </ul>
-            </div>
-          </div>
-          <div class="tli">
-            <div class="tl-l"><div class="tl-dot"></div></div>
-            <div class="tl-b">
-              <div class="tl-date">2008 — Present</div>
-              <div class="tl-role">Digital Production Manager</div>
-              <div class="tl-org">King Abdulaziz City for Science & Technology — KACST</div>
-              <ul class="tl-ul">
-                <li>Led documentary production & high-impact campaigns</li>
-                <li>Managed 50+ digital campaigns with measurable results</li>
-                <li>G20 Summit films & LEAP Conference 23 & 24</li>
-                <li>Pioneered 360° video & AI in corporate production</li>
-              </ul>
-            </div>
-          </div>
+      <div class="exp-card">
+        <div class="exp-ar">
+          <div class="edt">٢٠٠٨ — حتى الآن</div>
+          <div class="erar">أخصائي إدارة إنتاج رقمي</div>
+          <div class="eorg">مدينة الملك عبدالعزيز للعلوم والتقنية — كاكست</div>
+          <ul class="eul">
+            <li>قيادة إنتاج الأفلام الوثائقية والحملات الإعلامية عالية التأثير</li>
+            <li>إدارة أكثر من 50 حملة رقمية بنتائج ملموسة</li>
+            <li>أفلام مجموعة العلوم S20 ضمن قمة G20</li>
+            <li>عضو الفريق الإعلامي لمؤتمر LEAP 23 & 24</li>
+            <li>ريادة تصوير 360° والذكاء الاصطناعي في الإنتاج</li>
+          </ul>
+        </div>
+        <div class="exp-timeline"><div class="exp-dot"></div></div>
+        <div class="exp-en">
+          <div class="edt">2008 — Present</div>
+          <div class="eren">Digital Production Manager</div>
+          <div class="eorg">King Abdulaziz City for Science & Technology — KACST</div>
+          <ul class="eul">
+            <li>Led documentary production & high-impact media campaigns</li>
+            <li>Managed 50+ digital campaigns with measurable results</li>
+            <li>Produced G20 Summit S20 Science Group films</li>
+            <li>Media team lead for LEAP Conference 23 & 24</li>
+            <li>Pioneered 360° video & AI in corporate production</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ══ VIDEOS — FULL WIDTH ══ -->
+<!-- VIDEOS -->
 <div class="bg-dark">
   <div class="wrap">
-    <div class="vid-title">
-      <div class="ar">أعمالي المرئية</div>
-      <div class="en">Visual Work · 10 Videos</div>
-    </div>
+    <div class="vtitle"><div class="ar">أعمالي المرئية</div><div class="en">Visual Work · 10 Videos</div></div>
     <div class="vgrid" id="vg"></div>
   </div>
 </div>
 
-<!-- ══ SKILLS ══ -->
+<!-- SKILLS -->
 <div class="bg-alt">
   <div class="wrap">
-    <div class="sec-label">
-      <span class="sec-label-ar">المهارات</span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-line"></span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-en">SKILLS & EDUCATION</span>
-    </div>
-    <div class="bi-heading"><div class="ar">المهارات والشهادات</div><div class="en">Skills & Certifications</div></div>
-    <div class="skills-wrap">
-      <div class="sk-ar">
-        <div class="sk-tags">
-          <span class="stag">إدارة المشاريع PMP</span>
-          <span class="stag">Prompt Engineering</span>
-          <span class="stag">Adobe Premiere</span>
-          <span class="stag">After Effects</span>
-          <span class="stag">Final Cut Pro</span>
-          <span class="stag">AI Video Tools</span>
-          <span class="stag">Seedance 2.0</span>
-          <span class="stag">إنتاج وثائقي</span>
-          <span class="stag">تصوير 360°</span>
-          <span class="stag">Live Streaming</span>
+    <div class="slbl"><span class="slbl-ar">المهارات</span><span class="slbl-dot"></span><span class="slbl-line"></span><span class="slbl-dot"></span><span class="slbl-en">SKILLS & EDUCATION</span></div>
+    <div class="bh"><div class="ar">المهارات والشهادات</div><div class="en">Skills & Certifications</div></div>
+    <div class="swrap">
+      <div class="sar">
+        <div class="stags">
+          <span class="stag">إدارة المشاريع PMP</span><span class="stag">Prompt Engineering</span>
+          <span class="stag">Adobe Premiere</span><span class="stag">After Effects</span>
+          <span class="stag">Final Cut Pro</span><span class="stag">AI Video Tools</span>
+          <span class="stag">Seedance 2.0</span><span class="stag">إنتاج وثائقي</span>
+          <span class="stag">تصوير 360°</span><span class="stag">Live Streaming</span>
           <span class="stag">التخطيط الاستراتيجي</span>
         </div>
         <div class="gdiv"></div>
@@ -376,19 +285,14 @@ footer{padding:28px 24px;border-top:1px solid rgba(255,255,255,.06);background:r
           <div class="cert"><div class="cdot"></div>برنامج تدريب سينمائي — NYFA نيويورك</div>
         </div>
       </div>
-      <div class="bi-line sk-line"></div>
-      <div class="sk-en">
-        <div class="sk-tags">
-          <span class="stag">Project Management PMP</span>
-          <span class="stag">Prompt Engineering</span>
-          <span class="stag">Adobe Premiere</span>
-          <span class="stag">After Effects</span>
-          <span class="stag">Final Cut Pro</span>
-          <span class="stag">AI Video Tools</span>
-          <span class="stag">Seedance 2.0</span>
-          <span class="stag">Documentary Production</span>
-          <span class="stag">360° Videography</span>
-          <span class="stag">Live Streaming</span>
+      <div class="biline"></div>
+      <div class="sen">
+        <div class="stags">
+          <span class="stag">Project Management PMP</span><span class="stag">Prompt Engineering</span>
+          <span class="stag">Adobe Premiere</span><span class="stag">After Effects</span>
+          <span class="stag">Final Cut Pro</span><span class="stag">AI Video Tools</span>
+          <span class="stag">Seedance 2.0</span><span class="stag">Documentary Production</span>
+          <span class="stag">360° Videography</span><span class="stag">Live Streaming</span>
           <span class="stag">Strategic Planning</span>
         </div>
         <div class="gdiv"></div>
@@ -404,48 +308,24 @@ footer{padding:28px 24px;border-top:1px solid rgba(255,255,255,.06);background:r
   </div>
 </div>
 
-<!-- ══ CONTACT ══ -->
+<!-- CONTACT -->
 <div class="bg-dark" id="contact">
   <div class="wrap">
-    <div class="sec-label">
-      <span class="sec-label-ar">تواصل</span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-line"></span>
-      <span class="sec-label-line-s"></span>
-      <span class="sec-label-en">CONTACT</span>
-    </div>
-    <div class="bi-heading"><div class="ar">تواصل معي</div><div class="en">Get In Touch</div></div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
-      <div class="cc">
-        <div class="cico">@</div>
-        <div>
-          <div class="clbl" style="font-family:'Tajawal',sans-serif;direction:rtl">البريد الإلكتروني · EMAIL</div>
-          <div class="cval">m.s.malki@gmail.com</div>
-        </div>
-      </div>
-      <div class="cc">
-        <div class="cico">#</div>
-        <div>
-          <div class="clbl" style="font-family:'Tajawal',sans-serif;direction:rtl">الجوال · MOBILE</div>
-          <div class="cval" style="direction:ltr">+966 559755500</div>
-        </div>
-      </div>
-      <div class="cc">
-        <div class="cico">📍</div>
-        <div>
-          <div class="clbl" style="font-family:'Tajawal',sans-serif;direction:rtl">الموقع · LOCATION</div>
-          <div class="cval" style="font-size:12px">الرياض · Riyadh, Saudi Arabia</div>
-        </div>
-      </div>
+    <div class="slbl"><span class="slbl-ar">تواصل</span><span class="slbl-dot"></span><span class="slbl-line"></span><span class="slbl-dot"></span><span class="slbl-en">CONTACT</span></div>
+    <div class="bh"><div class="ar">تواصل معي</div><div class="en">Get In Touch</div></div>
+    <div class="ct3">
+      <div class="cc"><div class="cico">@</div><div><div class="clbl">البريد الإلكتروني · EMAIL</div><div class="cval">m.s.malki@gmail.com</div></div></div>
+      <div class="cc"><div class="cico">#</div><div><div class="clbl">الجوال · MOBILE</div><div class="cval">0559755500</div></div></div>
+      <div class="cc"><div class="cico">📍</div><div><div class="clbl">الموقع · LOCATION</div><div class="cval">الرياض · Riyadh, KSA</div></div></div>
     </div>
   </div>
 </div>
 
 <footer>
-  <div class="foot-inner">
-    <span class="foot-ar">ماجد سعيد المالكي · الرياض ٢٠٢٦</span>
-    <span class="foot-sep">|</span>
-    <span class="foot-en">Majed Al-Malki · Digital Production Specialist · 2026</span>
+  <div class="fi">
+    <span class="far">ماجد سعيد المالكي · الرياض ٢٠٢٦</span>
+    <span style="color:#1a3a5a">|</span>
+    <span class="fen">Majed Al-Malki · Digital Production Specialist · 2026</span>
   </div>
 </footer>
 
